@@ -23,4 +23,4 @@ Os genes são biologicamente fundamentais. No entanto, há variantes que express
 
 # Resultados
 
-Com relação
+EDNRB e PMEL apresentaram identidade de 92,33% e 84,01%, respectivamente. A discrepância entre os dois se deve a PMEL exibir 3 gaps, enquanto EDNRB não possui nenhum. Pelo STRING, observei que EDNRB, PMEL e MITF cumprem papel semelhante, pois estão em GO:0048066, GO: 0032438 e GO: 0043473. Logo, são ligados aos mesmos processos de pigmentação e desenvolvimento de melanócitos.
