@@ -48,6 +48,10 @@ Pelo STRING, observei que EDNRB, PMEL e MITF atuam em um mesmo sistema biológic
 | *GO:0048066* | Developmental pigmentation (Desenvolvimento da pigmentação) | EDNRB, PMEL, MITF | Diferenciação e desenvolvimento da linhagem melanocítica |
 | *GO:0032438* | Melanosome organization (Organização de melanossomos) | PMEL, MITF | Estruturação e maturação intracelular da organela de melanina |
 
+![Rede de interação funcional no STRING envolvendo EDNRB, PMEL e MITF](string_cao.png)
+
+*Figura: Rede de interação funcional obtida no STRING para EDNRB, PMEL e MITF.*
+
 ![Rede de interação funcional no STRING envolvendo EDNRB, PMEL e MITF](string_cavalo.png)
 
 *Figura: Rede de interação funcional obtida no STRING para EDNRB, PMEL e MITF.*
