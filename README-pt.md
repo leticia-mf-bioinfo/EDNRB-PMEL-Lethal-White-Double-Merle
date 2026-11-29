@@ -25,8 +25,8 @@ Os genes são biologicamente fundamentais. No entanto, há variantes que express
 
 | Gene | Comprimento (aa) | Identidade | Resíduos Idênticos | Substituições | Gaps | Conservação Relativa |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **EDNRB** | 443 | 92,33% | 409 / 443 | 34 (7,67%) | 0 (0,00%) | Alta conservação estrutural entre as espécies |
-| **PMEL** | 663 | 84,01% | 557 / 663 | 100 (15,08%) | 6 (0,90%) | Maior taxa de substituições e gaps |
+| *EDNRB* | 443 | 92,33% | 409 / 443 | 34 (7,67%) | 0 (0,00%) | Alta conservação estrutural entre as espécies |
+| *PMEL* | 663 | 84,01% | 557 / 663 | 100 (15,08%) | 6 (0,90%) | Maior taxa de substituições e gaps |
 
 | Termo GO | Processo Biológico | Genes Associados na Rede | Relevância Funcional |
 | :--- | :--- | :--- | :--- |
