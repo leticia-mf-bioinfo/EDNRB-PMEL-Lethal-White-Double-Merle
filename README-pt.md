@@ -23,4 +23,6 @@ Os genes são biologicamente fundamentais. No entanto, há variantes que express
 
 # Resultados
 
-EDNRB e PMEL apresentaram identidade de 92,33% e 84,01%, respectivamente. A discrepância entre os dois se deve a PMEL exibir 3 gaps, enquanto EDNRB não possui nenhum. Pelo STRING, observei que EDNRB, PMEL e MITF cumprem papel semelhante, pois estão em GO:0048066, GO: 0032438 e GO: 0043473. Logo, são ligados aos mesmos processos de pigmentação e desenvolvimento de melanócitos.
+EDNRB e PMEL apresentaram identidade de 92,33% e 84,01%, nessa ordem. A discrepância entre os dois se deve a uma maior substituição de aminoácido nas sequências de PMEL, além dele possuir 3 gaps, enquanto EDNRB não possui nenhum. Pelo STRING, observei que EDNRB, PMEL e MITF atuam em um mesmo sistema biológico, porém em etapas diferentes, pois estão respectivamente em GO:0048066, GO: 0032438 e GO: 0043473. Logo, são ligados aos processos de pigmentação e desenvolvimento de melanócitos. 
+PMEL é responsável pela por codificar a glicoproteína Pmel17, que faz a formação da pigmentação dos melanossomos
+Apesar disso, a alteração em cada gene acaba tendo desfecho diferente para cada animal. As mutações em EDNRB agem prejudicando a migração embrionária das células da crista neural, de modo que elas não chegam ao intestino do cavalo e o animal morre por ausência de peristaltismo. Já em PMEL, as células não chegam ao ouvido, às vezes não chegam aos olhos. O resultado é um cão surdo e com olhos mal formados.
