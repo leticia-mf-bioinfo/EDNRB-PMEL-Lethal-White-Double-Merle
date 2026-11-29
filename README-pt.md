@@ -29,7 +29,7 @@ Os genes são biologicamente fundamentais. No entanto, há variantes que express
 | *PMEL* | 663 | 84,01% | 557 / 663 | 100 (15,08%) | 6 (0,90%) | Maior taxa de substituições e gaps |
 
 **Visualização dos gaps identificados no alinhamento de PMEL (cão vs. cavalo):**
-'''
+```
 target          360 TTLAQMPTTEGIGTTPEQVPTSEVISTTLAET-T----GTTPEGSTAEPSGTTGEQVTTK
                 360 ||..|.||.|.||||||||.|||...|||||.-|----|.|||.||.||||||..|||..
 query           360 TTPVQVPTAEDIGTTPEQVSTSEFLGTTLAEMPTAEAKGMTPEVSTPEPSGTTVAQVTAT
@@ -37,7 +37,7 @@ query           360 TTPVQVPTAEDIGTTPEQVSTSEFLGTTLAEMPTAEAKGMTPEVSTPEPSGTTVAQVTAT
 target          655 QQV 658
                 660 |-| 663
 query           660 Q-V 662
-'''
+```
 
 | Termo GO | Processo Biológico | Genes Associados na Rede | Relevância Funcional |
 | :--- | :--- | :--- | :--- |
