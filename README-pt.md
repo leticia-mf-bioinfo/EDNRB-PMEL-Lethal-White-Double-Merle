@@ -59,3 +59,13 @@ Pelo STRING, observei que EDNRB, PMEL e MITF atuam em um mesmo sistema biológic
 A mutação em cada gene acaba tendo desfecho diferente para as duas espécies.
 PMEL é responsável por codificar a glicoproteína Pmel17, que permite a morfogênese e pigmentação dos melanossomos. Por isso, alterações em PMEL afetam morfologicamente os melanócitos, prejudicando a pele, olhos e ouvidos do cão de fenótipo duplo merle.
 Por outro lado, EDNRB age na migração das células da crista neural. Assim, os melanócitos não chegam devidamente à pele, resultando em um potro completamente branco (lethal white overo) e os neurônios entéricos não inervam adequadamente o intestino, levando à morte por ausência de peristaltismo.
+## Referências
+
+### Ferramentas e bases de dados
+- **Biopython:** Cock, P. J. A. et al. *Biopython: freely available Python tools for computational molecular biology and bioinformatics*. Bioinformatics, v. 25, n. 11, p. 1422–1423, 2009. DOI: [10.1093/bioinformatics/btp163](https://doi.org/10.1093/bioinformatics/btp163)
+- **STRING:** Szklarczyk, D. et al. *The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest*. Nucleic Acids Research, v. 51, n. D1, p. D638–D646, 2023. DOI: [10.1093/nar/gkac1000](https://doi.org/10.1093/nar/gkac1000)
+- **Gene Ontology (GO):** Gene Ontology Consortium et al. *The Gene Ontology knowledgebase in 2023*. Genetics, v. 224, n. 1, iyad031, 2023. DOI: [10.1093/genetics/iyad031](https://doi.org/10.1093/genetics/iyad031)
+
+### Genética e fenótipos em animais domésticos
+- **Genética da surdez e pigmentação em animais domésticos:** Strain, G. M. *The genetics of deafness in domestic animals*. Frontiers in Veterinary Science, v. 2, art. 29, 2015. DOI: [10.3389/fvets.2015.00029](https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2015.00029/full)
+- **Síndrome do potro branco letal (*Lethal white foal syndrome*):** Keppers, H. A.; Gonda, M. G. *Lethal white foal syndrome: a review*. Canadian Journal of Animal Science, v. 105, p. 1–8, 2025. DOI: [10.1139/cjas-2024-0077](https://cdnsciencepub.com/doi/full/10.1139/cjas-2024-0077)
