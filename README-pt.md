@@ -50,11 +50,11 @@ Pelo STRING, observei que EDNRB, PMEL e MITF atuam em um mesmo sistema biológic
 
 ![Rede de interação funcional no STRING envolvendo EDNRB, PMEL e MITF](string_cao.png)
 
-*Figura: Rede de interação funcional obtida no STRING para EDNRB, PMEL e MITF.*
+*Figura: Rede de interação funcional obtida no STRING para EDNRB, PMEL e MITF para o cão.*
 
 ![Rede de interação funcional no STRING envolvendo EDNRB, PMEL e MITF](string_cavalo.png)
 
-*Figura: Rede de interação funcional obtida no STRING para EDNRB, PMEL e MITF.*
+*Figura: Rede de interação funcional obtida no STRING para EDNRB, PMEL e MITF para o cavalo.*
 
 A mutação em cada gene acaba tendo desfecho diferente para as duas espécies.
 PMEL é responsável por codificar a glicoproteína Pmel17, que permite a morfogênese e pigmentação dos melanossomos. Por isso, alterações em PMEL afetam morfologicamente os melanócitos, prejudicando a pele, olhos e ouvidos do cão de fenótipo duplo merle.
