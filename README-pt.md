@@ -22,6 +22,7 @@ Os genes são biologicamente fundamentais. No entanto, há variantes que express
 - STRING
 
 # Resultados e Discussão
+EDNRB e PMEL apresentaram identidade de 92,33% e 84,01%, respectivamente. A discrepância entre os dois se deve a uma maior substituição de aminoácidos nas sequências de PMEL, além dele possuir 6 gaps, enquanto EDNRB não tem nenhum.
 
 | Gene | Comprimento (aa) | Identidade | Resíduos Idênticos | Substituições | Gaps | Conservação Relativa |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -39,12 +40,14 @@ target          655 QQV 658
 query           660 Q-V 662
 ```
 
+Pelo STRING, observei que EDNRB, PMEL e MITF atuam em um mesmo sistema biológico, porém em etapas diferentes, nos processos GO:0048066 (desenvolvimento da pigmentação), GO:0032438 (organização de melanossomos) e GO:0043473 (pigmentação). Logo, são ligados aos processos de pigmentação e desenvolvimento de melanócitos.
+
 | Termo GO | Processo Biológico | Genes Associados na Rede | Relevância Funcional |
 | :--- | :--- | :--- | :--- |
 | *GO:0043473* | Pigmentation (Pigmentação) | EDNRB, PMEL, MITF | Via geral compartilhada de regulação e síntese de pigmento |
 | *GO:0048066* | Developmental pigmentation (Desenvolvimento da pigmentação) | EDNRB, PMEL, MITF | Diferenciação e desenvolvimento da linhagem melanocítica |
 | *GO:0032438* | Melanosome organization (Organização de melanossomos) | PMEL, MITF | Estruturação e maturação intracelular da organela de melanina |
 
-EDNRB e PMEL apresentaram identidade de 92,33% e 84,01%, respectivamente. A discrepância entre os dois se deve a uma maior substituição de aminoácidos nas sequências de PMEL, além dele possuir 6 gaps, enquanto EDNRB não tem nenhum. Pelo STRING, observei que EDNRB, PMEL e MITF atuam em um mesmo sistema biológico, porém em etapas diferentes, nos processos GO:0048066 (desenvolvimento da pigmentação), GO:0032438 (organização de melanossomos) e GO:0043473 (pigmentação). Logo, são ligados aos processos de pigmentação e desenvolvimento de melanócitos. A mutação em cada gene acaba tendo desfecho diferente para as duas espécies.
+A mutação em cada gene acaba tendo desfecho diferente para as duas espécies.
 PMEL é responsável por codificar a glicoproteína Pmel17, que permite a morfogênese e pigmentação dos melanossomos. Por isso, alterações em PMEL afetam morfologicamente os melanócitos, prejudicando a pele, olhos e ouvidos do cão de fenótipo duplo merle.
 Por outro lado, EDNRB age na migração das células da crista neural. Assim, os melanócitos não chegam devidamente à pele, resultando em um potro completamente branco (lethal white overo) e os neurônios entéricos não inervam adequadamente o intestino, levando à morte por ausência de peristaltismo.
