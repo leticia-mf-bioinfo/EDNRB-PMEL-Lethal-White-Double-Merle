@@ -28,6 +28,17 @@ Os genes são biologicamente fundamentais. No entanto, há variantes que express
 | *EDNRB* | 443 | 92,33% | 409 / 443 | 34 (7,67%) | 0 (0,00%) | Alta conservação estrutural entre as espécies |
 | *PMEL* | 663 | 84,01% | 557 / 663 | 100 (15,08%) | 6 (0,90%) | Maior taxa de substituições e gaps |
 
+*Visualização dos *gaps identificados no alinhamento de PMEL (cão vs. cavalo):**
+
+text
+target          360 TTLAQMPTTEGIGTTPEQVPTSEVISTTLAET-T----GTTPEGSTAEPSGTTGEQVTTK
+                360 ||..|.||.|.||||||||.|||...|||||.-|----|.|||.||.||||||..|||..
+query           360 TTPVQVPTAEDIGTTPEQVSTSEFLGTTLAEMPTAEAKGMTPEVSTPEPSGTTVAQVTAT
+
+target          655 QQV 658
+                660 |-| 663
+query           660 Q-V 662
+
 | Termo GO | Processo Biológico | Genes Associados na Rede | Relevância Funcional |
 | :--- | :--- | :--- | :--- |
 | *GO:0043473* | Pigmentation (Pigmentação) | EDNRB, PMEL, MITF | Via geral compartilhada de regulação e síntese de pigmento |
