@@ -40,13 +40,12 @@ target          655 QQV 658
 query           660 Q-V 662
 ```
 
-Pelo STRING, observei que EDNRB, PMEL e MITF atuam em um mesmo sistema biológico, porém em etapas diferentes, nos processos GO:0048066 (desenvolvimento da pigmentação), GO:0032438 (organização de melanossomos) e GO:0043473 (pigmentação). Logo, são ligados aos processos de pigmentação e desenvolvimento de melanócitos.
+Pelo STRING, observei que EDNRB, PMEL e MITF atuam em um mesmo sistema biológico, porém em etapas diferentes, nos processos GO:0048066 (desenvolvimento da pigmentação) e GO:0043473 (pigmentação). Logo, são ligados aos processos de pigmentação e desenvolvimento de melanócitos.
 
 | Termo GO | Processo Biológico | Genes Associados na Rede | Relevância Funcional |
 | :--- | :--- | :--- | :--- |
 | *GO:0043473* | Pigmentation (Pigmentação) | EDNRB, PMEL, MITF | Via geral compartilhada de regulação e síntese de pigmento |
 | *GO:0048066* | Developmental pigmentation (Desenvolvimento da pigmentação) | EDNRB, PMEL, MITF | Diferenciação e desenvolvimento da linhagem melanocítica |
-| *GO:0032438* | Melanosome organization (Organização de melanossomos) | PMEL, MITF | Estruturação e maturação intracelular da organela de melanina |
 
 ![Rede de interação funcional no STRING envolvendo EDNRB, PMEL e MITF](arquivos/string_cao.png)
 
