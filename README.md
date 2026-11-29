@@ -10,7 +10,7 @@ Os genes são biologicamente fundamentais. No entanto, há variantes que express
 - Entender por que a letalidade se restringe ao cavalo.
 
 # Métodos
-1. Baixei as sequências FASTA de PMEL e EDNRB do cão e do cavalo pelo banco de dados National Center for Biotechnology Information (NCBI);
+1. Baixei as sequências FASTA de PMEL e EDNRB do cão e do cavalo através da base de dados National Center for Biotechnology Information (NCBI);
 2. Calculei a identidade e a similaridade, usando Python e Biopython pelo Visual Studio Code (VS Code) para comparar as sequências de proteína;
 3. Utilizei o Search Tool for the Retrieval of Interacting Genes/Proteins (STRING) para observar as redes de interação entre MITF, PMEL e EDNRB nas duas espécies.
   
