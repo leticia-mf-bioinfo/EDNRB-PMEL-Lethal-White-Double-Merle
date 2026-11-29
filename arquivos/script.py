@@ -8,7 +8,6 @@ def calcular_identidade(arquivo1, arquivo2):
     aligner = PairwiseAligner()
     aligner.mode = 'global'
     alinhamento = aligner.align(seq1, seq2)[0]
-    alinhamento = aligner.align(seq1, seq2)[0]
     print(alinhamento)
     seq_a = str(alinhamento[0])
     seq_b = str(alinhamento[1])
@@ -35,5 +34,5 @@ def calcular_identidade(arquivo1, arquivo2):
             print(f"Posicao {pos}: {a} -> {b}")
     print("---")
 
-calcular_identidade("PMEL_cao.fasta", "PMEL_cavalo.fasta")
-calcular_identidade("EDNRB_cao.fasta", "EDNRB_cavalo.fasta")
+calcular_identidade("arquivos/PMEL_cao.fasta", "arquivos/PMEL_cavalo.fasta")
+calcular_identidade("arquivos/EDNRB_cao.fasta", "arquivos/EDNRB_cavalo.fasta")
