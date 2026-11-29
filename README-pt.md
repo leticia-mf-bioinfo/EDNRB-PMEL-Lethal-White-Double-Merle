@@ -1,6 +1,6 @@
 # EDNRB-PMEL-Lethal-White-Double-Merle
 
-Os genes são biologicamente fundamentais. No entanto, há variantes que expressam condições prejudiciais, podendo até ser incompatíveis com a vida. Com a regulação feita pelo melanocyte inducing transcription factor (MITF), o gene premelanosome protein (PMEL) está relacionado à cor branca e à surdez em cães (*Canis lupus familiaris*) duplo merle, enquanto endothelin receptor type B (EDNRB) faz o mesmo em cavalos (*Equus caballus*) frame overo e vai além: é letal.
+Os genes são biologicamente fundamentais. No entanto, há variantes que expressam condições prejudiciais, podendo até ser incompatíveis com a vida. Com a regulação feita pelo melanocyte inducing transcription factor (MITF), o gene premelanosome protein (PMEL) está relacionado à cor branca e à surdez em cães (*Canis lupus familiaris*) duplo merle, enquanto endothelin receptor type B (EDNRB) faz o mesmo em cavalos (*Equus caballus*) lethal white overo e vai além: é letal.
 
 # Objetivos
 
@@ -21,8 +21,23 @@ Os genes são biologicamente fundamentais. No entanto, há variantes que express
 - Biopython
 - STRING
 
-# Resultados
+# Resultados e Discussão
 
-EDNRB e PMEL apresentaram identidade de 92,33% e 84,01%, respectivamente. A discrepância entre os dois se deve a uma maior substituição de aminoácido nas sequências de PMEL, além dele possuir 3 gaps, enquanto EDNRB não possui nenhum. Pelo STRING, observei que EDNRB, PMEL e MITF atuam em um mesmo sistema biológico, porém em etapas diferentes, pela via GO:0048066, GO: 0032438 e GO: 0043473. Logo, são ligados aos processos de pigmentação e desenvolvimento de melanócitos. A alteração em cada gene acaba tendo desfecho diferente para as duas espécies.
-PMEL é responsável pela por codificar a glicoproteína Pmel17, que faz a formação da pigmentação dos melanossomos. Por isso, alterações em PMEL afetam morfologicamente os melanócitos, prejudicando a pele, olhos e ouvidos do cão de fenótipo duplo merle.
-Por outro lado, EDNRB age na migração das células da crista neural, logo, os neurônios entéricos e melanócitos não chegam ao intestino do potro, causando a morte por ausência de peristaltismo.
+### Alinhamento de Sequências (*Canis lupus familiaris* vs. *Equus caballus*)
+
+| Gene | Identidade (%) | Gaps | Conservação Relativa |
+| :--- | :---: | :---: | :--- |
+| **EDNRB** | 92,33% | 0 | Alta conservação estrutural entre as espécies |
+| **PMEL** | 84,01% | 3 | Maior taxa de substituições e inserções/deleções (indels) |
+
+### Análise Funcional de Redes (STRING / Gene Ontology)
+
+| Termo GO | Processo Biológico | Genes Associados na Rede | Relevância Funcional |
+| :--- | :--- | :--- | :--- |
+| *GO:0043473* | Pigmentation (Pigmentação) | EDNRB, PMEL, MITF | Via geral compartilhada de regulação e síntese de pigmento |
+| *GO:0048066* | Developmental pigmentation (Desenvolvimento da pigmentação) | EDNRB, PMEL, MITF | Diferenciação e desenvolvimento da linhagem melanocítica |
+| *GO:0032438* | Melanosome organization (Organização de melanossomos) | PMEL, MITF | Estruturação e maturação intracelular da organela de melanina |
+
+EDNRB e PMEL apresentaram identidade de 92,33% e 84,01%, respectivamente. A discrepância entre os dois se deve a uma maior substituição de aminoácidos nas sequências de PMEL, além dele possuir 3 gaps, enquanto EDNRB não tem nenhum. Pelo STRING, observei que EDNRB, PMEL e MITF atuam em um mesmo sistema biológico, porém em etapas diferentes, nos processos GO:0048066 (desenvolvimento da pigmentação), GO:0032438 (organização de melanossomos) e GO:0043473 (pigmentação). Logo, são ligados aos processos de pigmentação e desenvolvimento de melanócitos. A mutação em cada gene acaba tendo desfecho diferente para as duas espécies.
+PMEL é responsável por codificar a glicoproteína Pmel17, que permite a morfogênese e pigmentação dos melanossomos. Por isso, alterações em PMEL afetam morfologicamente os melanócitos, prejudicando a pele, olhos e ouvidos do cão de fenótipo duplo merle.
+Por outro lado, EDNRB age na migração das células da crista neural. Assim, os melanócitos não chegam devidamente à pele, resultando em um potro completamente branco (lethal white overo) e os neurônios entéricos não inervam adequadamente o intestino, levando à morte por ausência de peristaltismo.
