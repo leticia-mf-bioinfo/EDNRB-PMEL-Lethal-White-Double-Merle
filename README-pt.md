@@ -48,6 +48,10 @@ Pelo STRING, observei que EDNRB, PMEL e MITF atuam em um mesmo sistema biológic
 | *GO:0048066* | Developmental pigmentation (Desenvolvimento da pigmentação) | EDNRB, PMEL, MITF | Diferenciação e desenvolvimento da linhagem melanocítica |
 | *GO:0032438* | Melanosome organization (Organização de melanossomos) | PMEL, MITF | Estruturação e maturação intracelular da organela de melanina |
 
+![Rede de interação funcional no STRING envolvendo EDNRB, PMEL e MITF](string_cavalo.png)
+
+*Figura: Rede de interação funcional obtida no STRING para EDNRB, PMEL e MITF.*
+
 A mutação em cada gene acaba tendo desfecho diferente para as duas espécies.
 PMEL é responsável por codificar a glicoproteína Pmel17, que permite a morfogênese e pigmentação dos melanossomos. Por isso, alterações em PMEL afetam morfologicamente os melanócitos, prejudicando a pele, olhos e ouvidos do cão de fenótipo duplo merle.
 Por outro lado, EDNRB age na migração das células da crista neural. Assim, os melanócitos não chegam devidamente à pele, resultando em um potro completamente branco (lethal white overo) e os neurônios entéricos não inervam adequadamente o intestino, levando à morte por ausência de peristaltismo.
